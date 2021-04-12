@@ -15,3 +15,8 @@ Here the VCC pin should be tied to the same +5V source as the atmega, GND should
 
 <blockquote class="imgur-embed-pub" lang="en" data-id="a/ZKvkVLb"  ><a href="//imgur.com/a/ZKvkVLb">Atmega Wiring</a></blockquote>
 
+
+## To Display A Custom Message
+
+Edit max719.h line 109 and you will find the string that sends the message to be displayed on the matrix
+
