@@ -13,3 +13,5 @@ The 5 output pins of the MAX729 that need to be wired to the arduino are VCC, GN
 ### If using a bare atmega328p
 Here the VCC pin should be tied to the same +5V source as the atmega, GND should be on the common ground with the atmega as well. CLK should be wired to pin 19 (PB5), CS should be wired to pin 16 (PB2), DIN should be wired to pin 17 (PB3).
 
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/ZKvkVLb"  ><a href="//imgur.com/a/ZKvkVLb">Atmega Wiring</a></blockquote>
+
