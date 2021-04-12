@@ -20,3 +20,6 @@ Here the VCC pin should be tied to the same +5V source as the atmega, GND should
 
 Edit max719.h line 109 and you will find the string that sends the message to be displayed on the matrix
 
+## Video Demo
+[Youtube Video Demo](https://youtu.be/NTnh9v--L80)
+
